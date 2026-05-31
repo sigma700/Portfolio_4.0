@@ -8,4 +8,5 @@ export default defineConfig({
   resolve: {
     dedupe: ["react", "react-dom", "react/jsx-runtime"],
   },
+  build: {outDir: "dist"},
 });
